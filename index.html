@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="pink"> <!-- Default tema awal: pink -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Template! 🧸</title>
+    <!-- Font Bulat Tanpa Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="birthday.css">
+</head>
+<body>
+
+    <!-- Tombol Ganti Tema Instan (Kanan Atas Layar) -->
+    <button class="theme-toggle" onclick="toggleTheme()" title="Ganti Tema Warna">
+        <span id="theme-icon">🌸</span> Ganti Tema
+    </button>
+
+    <!-- Elemen Dekorasi Kelopak Bunga / Awan Terbang -->
+    <div class="decor icon-1" id="dec-1">🌸</div>
+    <div class="decor icon-2" id="dec-2">✨</div>
+    <div class="decor icon-3" id="dec-3">🌷</div>
+    <div class="decor icon-4" id="dec-4">✨</div>
+
+    <!-- ================= HALAMAN 1: WELCOME SCREEN ================= -->
+    <div class="bday-page active" id="bday-page-1">
+        <div class="bday-box">
+            <div class="bear-header" id="welcome-bear">🧸🎂</div>
+            <div class="bday-subtitle">Special Day For:</div>
+            <h1 class="bday-name">Reydan Jad Husam Gautama</h1>
+            <p class="bday-greet">Selamat bertambah usia, Kakak Hebat! Sini masuk, ada kejutan interaktif kecil yang sudah disiapkan khusus buat kakak... 💖</p>
+            <button class="btn-bday-cream" onclick="changeBdayPage(2)">
+                <span class="ribbon">🎀</span> Buka Kado <span class="ribbon">🎀</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= HALAMAN 2: TIUP LILIN INTERAKTIF ================= -->
+    <div class="bday-page" id="bday-page-2">
+        <div class="bday-box">
+            <button class="btn-bday-back" onclick="changeBdayPage(1)">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            
+            <h2 class="section-title">Make a Wish dulu yya... 🌟</h2>
+            
+            <!-- Elemen Kue Ulang Tahun CSS -->
+            <div class="cake-container" onclick="blowCandle()">
+                <div class="candle" id="cake-candle">
+                    <div class="flame" id="candle-flame"></div>
+                </div>
+                <div class="cake-layer layer-top"></div>
+                <div class="cake-layer layer-bottom"></div>
+            </div>
+
+            <p class="cake-instruction" id="cake-status">👉 Klik pada lilin/kue untuk meniup lilinnya! 👈</p>
+            
+            <button class="btn-bday-cream" id="btn-next-gift" onclick="changeBdayPage(3)" style="display: none; margin: 20px auto 0;">
+                Lihat Hadiah Utama 🎁
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= HALAMAN 3: HADIAH UTAMA & GALERI SURAT ================= -->
+    <div class="bday-page" id="bday-page-3">
+        <div class="bday-box">
+            <button class="btn-bday-back" onclick="changeBdayPage(2)">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <div class="bear-header">🎉🥳</div>
+            <h2 class="section-title" style="margin-bottom: 10px;">Happy Level Up, Kak!</h2>
+            
+            <!-- Slot Foto Polaroid Estetik -->
+            <div class="polaroid-frame">
+                <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500" alt="Birthday" class="polaroid-img">
+                <p class="polaroid-text">The Best View is Always You 🧸✨</p>
+            </div>
+
+            <!-- Isi Surat Ulang Tahun -->
+            <div class="bday-letter">
+                <p>Hai Kakak Sayang, Happy Birthday yya! 🎂✨</p>
+                <p>Semoga di umur yang baru ini, kakak selalu dikelilingi kebahagiaan, diberikan kesehatan yang luar biasa, dan dimudahkan segala urusan serta target-target masa depan kakak. Ade bangga banget punya pacar sehebat, semandiri, dan sepekerja keras kakak.</p>
+                <p>Makasih ya udah lahir ke dunia dan jadi bagian paling indah di hidup ade. Jangan pernah capek buat tumbuh jadi pribadi yang lebih dewasa bareng-bareng ade, ya? Love you today, tomorrow, and endlessly.</p>
+            </div>
+
+            <!-- Musik Spotify Kado -->
+            <div class="bday-spotify">
+                <a href="http://googleusercontent.com/spotify.com/birthday-song" target="_blank" id="spotify-link">
+                    <i class="fa-solid fa-heart"></i> Lagu Spesial Hari Ini (Klik Di Sini)
+                </a>
+            </div>
+
+            <div class="bday-footer">
+                Always Yours, Sherrén D'Or Chieräffiel's.
+            </div>
+        </div>
+    </div>
+
+    <script src="birthday.js"></script>
+</body>
+</html>
